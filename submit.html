@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>PackShowcase | Submit Design</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="logo" href="index.html">Pack<span>Showcase</span></a><button class="menu-toggle" aria-label="Toggle navigation">☰</button><nav class="nav"><a href="index.html">Home</a><a href="categories.html">Categories</a><a href="gallery.html">Gallery</a><a href="details.html">Design Details</a><a class="active" href="submit.html">Submit Design</a><button id="themeToggle" class="theme-btn" type="button">☾</button></nav></header>
+<main>
+<section class="page-banner"><p class="eyebrow">YOUR IDEA, OUR SHOWCASE</p><h1>Submit a design</h1><p>Fill in the form to share your packaging concept.</p></section>
+<section class="section form-section"><div class="form-intro"><p class="eyebrow">CREATIVE COMMUNITY</p><h2>Have a package idea?</h2><p>Tell us about your concept. This demo form validates your details and displays a confirmation on this page.</p><div class="form-note">✦ All fields marked * are required.</div></div>
+<form id="designForm" class="design-form" novalidate>
+<label for="designerName">Designer name *</label><input id="designerName" name="designerName" type="text" placeholder="Your full name" required minlength="2">
+<label for="designerEmail">Email address *</label><input id="designerEmail" name="designerEmail" type="email" placeholder="name@example.com" required>
+<label for="designTitle">Design title *</label><input id="designTitle" name="designTitle" type="text" placeholder="Name your packaging design" required minlength="3">
+<label for="designCategory">Product category *</label><select id="designCategory" name="designCategory" required><option value="">Choose a category</option><option>Food & Beverage</option><option>Cosmetics</option><option>Gift</option><option>Electronics</option><option>Eco-Friendly</option></select>
+<label for="designDescription">Design description *</label><textarea id="designDescription" name="designDescription" rows="5" placeholder="Describe the material, style and purpose..." required minlength="10"></textarea>
+<p id="formError" class="form-error" role="alert"></p><button class="btn" type="submit">Submit Concept ↗</button><p id="formSuccess" class="form-success" role="status"></p>
+</form></section>
+</main><footer class="footer"><p>© 2026 PackShowcase · Web Technology Lab Project</p><a href="gallery.html">Browse designs →</a></footer>
+</body></html>

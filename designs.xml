@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<packagingDesigns>
+  <design>
+    <id>1</id>
+    <name>Sunrise Coffee Pouch</name>
+    <category>Food &amp; Beverage</category>
+    <material>Flexible food-safe pouch</material>
+    <description>A warm package concept for roasted coffee.</description>
+  </design>
+  <design>
+    <id>2</id>
+    <name>Botanical Skincare</name>
+    <category>Cosmetics</category>
+    <material>Glass bottle and paper carton</material>
+    <description>A calm natural design for skincare products.</description>
+  </design>
+  <design>
+    <id>3</id>
+    <name>Celebration Gift Box</name>
+    <category>Gift</category>
+    <material>Rigid cardboard</material>
+    <description>A festive box for special occasions.</description>
+  </design>
+  <design>
+    <id>4</id>
+    <name>Minimal Tech Box</name>
+    <category>Electronics</category>
+    <material>Recycled cardboard</material>
+    <description>A protective package for small electronic devices.</description>
+  </design>
+  <design>
+    <id>5</id>
+    <name>Earth Kraft Package</name>
+    <category>Eco-Friendly</category>
+    <material>Kraft paper</material>
+    <description>A minimal recyclable packaging concept.</description>
+  </design>
+</packagingDesigns>

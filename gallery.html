@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>PackShowcase | Gallery</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<a class="logo" href="index.html">Pack<span>Showcase</span></a>
+<button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+<nav class="nav"><a href="index.html">Home</a>
+<a href="categories.html">Categories</a>
+<a class="active" href="gallery.html">Gallery</a>
+<a href="details.html">Design Details</a>
+<a href="submit.html">Submit Design</a>
+<button id="themeToggle" class="theme-btn" type="button">☾</button></nav></header>
+<main>
+<section class="page-banner">
+<p class="eyebrow">THE DESIGN COLLECTION</p>
+<h1>Packaging gallery</h1>
+<p>Search, filter and preview packaging concepts.</p></section>
+<section class="section">
+<div class="gallery-tools">
+<input id="designSearch" type="search" placeholder="Search designs..." aria-label="Search designs">
+<select id="categoryFilter" aria-label="Filter category">
+    
+<option value="all">All categories</option>
+<option value="food">Food & Beverage</option>
+<option value="cosmetics">Cosmetics</option>
+<option value="gift">Gift</option>\
+<option value="electronics">Electronics</option>
+<option value="eco">Eco-Friendly</option>
+</select><span id="resultCount" class="result-count">6 designs</span></div>
+<div id="galleryGrid" class="gallery-grid">
+<article class="design-card" data-category="food" data-name="sunrise coffee pouch">
+<div class="design-art art-coffee"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTY8Gup_nrHevKY_Jmr8yZnrTX8TyeFG_VCeQVbqRt_w&s=10" width="250" height="250"></div>
+<div class="design-info"><span class="tag">Food & Beverage</span>
+<h3>Sunrise Coffee Pouch</h3>
+<button class="preview-btn" data-title="Sunrise Coffee Pouch" data-description="A warm, bold pouch concept for roasted coffee beans.">Quick preview ↗</button></div></article>
+<article class="design-card" data-category="cosmetics" data-name="botanical skincare">
+<div class="design-art art-botanical"><img src="https://static.wixstatic.com/media/eb50aa_17d572ad6c2a4d50b18b698acb96ce49~mv2.jpg/v1/fill/w_980,h_980,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/eb50aa_17d572ad6c2a4d50b18b698acb96ce49~mv2.jpg" width="250" height="250"></div>
+<div class="design-info"><span class="tag">Cosmetics</span>
+<h3>Botanical Skincare</h3>
+<button class="preview-btn" data-title="Botanical Skincare" data-description="A calm, natural visual identity for skincare products.">Quick preview ↗</button></div></article>
+<article class="design-card" data-category="gift" data-name="celebration gift box">
+<div class="design-art art-gift"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTQsyt9oL5F56SDMLw8a77-ygA-JahnHrmFk2TvkCKPw&s"></div>
+<div class="design-info"><span class="tag">Gift</span>
+<h3>Celebration Gift Box</h3>
+<button class="preview-btn" data-title="Celebration Gift Box" data-description="A festive gift box concept with a simple premium look.">Quick preview ↗</button></div></article>
+<article class="design-card" data-category="electronics" data-name="minimal tech box">
+<div class="design-art art-tech"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Aq6KKe5dQFRLQJzNne-iacp7NkqthtPoX4okfswzeA&s"></div>
+<div class="design-info"><span class="tag">Electronics</span>
+<h3>Minimal Tech Box</h3>
+<button class="preview-btn" data-title="Minimal Tech Box" data-description="A neat, protective package concept for small devices.">Quick preview ↗</button></div></article>
+<article class="design-card" data-category="eco" data-name="earth kraft package">
+<div class="design-art art-earth"><img src="https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2025/JULY/24/UBkFJB91_cf0f7a6b221e4b3399b1df91c3c21c06.jpg" width="250" height="250"></div>
+<div class="design-info"><span class="tag">Eco-Friendly</span>
+<h3>Earth Kraft Package</h3>
+<button class="preview-btn" data-title="Earth Kraft Package" data-description="A recyclable kraft paper packaging concept.">Quick preview ↗</button></div></article>
+<article class="design-card" data-category="food" data-name="berry snack carton">
+<div class="design-art art-berry"><span>BERRY<br>GOOD</span></div>
+<div class="design-info"><span class="tag">Food & Beverage</span>
+<h3>Berry Snack Carton</h3>
+<button class="preview-btn" data-title="Berry Snack Carton" data-description="A playful carton design for fruit-based snacks.">Quick preview ↗</button></div></article>
+</div>
+<p id="noResults" class="empty-state" hidden>No designs found. Try another search.</p>
+</section>
+</main>
+<div id="previewModal" class="modal" aria-hidden="true">
+<div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<button id="modalClose" class="modal-close" aria-label="Close preview">×</button>
+<p class="eyebrow">DESIGN PREVIEW</p>
+<h2 id="modalTitle">Design name</h2>
+<p id="modalDescription">Design description</p>
+<a class="btn" href="details.html">View details</a></div></div>
+<footer class="footer">
+<p>© Online Packaging Design Showcase  Web Technology Lab Project</p>
+<a href="submit.html">Submit your idea →</a></footer>
+</body></html>
